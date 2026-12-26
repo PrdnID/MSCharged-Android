@@ -5,11 +5,11 @@
 **Port tidak resmi Mario Strikers Charged (Wii) ke Android lewat dekompilasi.**
 Dibangun dengan Recharged, Aurora, Vulkan, dan SDL3.
 
-![Dilihat](https://komarev.com/ghpvc/?username=Gaaprdn-MSCharged-Android&label=Dilihat&color=blue&style=for-the-badge)
-![Unduh](https://img.shields.io/github/downloads/Gaaprdn/MSCharged-Android/total?label=Unduh&style=for-the-badge&color=brightgreen&v=3)
-![Rilis](https://img.shields.io/github/v/release/Gaaprdn/MSCharged-Android?label=Rilis&style=for-the-badge&color=orange&v=3)
+![Dilihat](https://komarev.com/ghpvc/?username=PrdnID-MSCharged-Android&label=Dilihat&color=blue&style=for-the-badge)
+![Unduh](https://img.shields.io/github/downloads/PrdnID/MSCharged-Android/total?label=Unduh&style=for-the-badge&color=brightgreen&v=3)
+![Rilis](https://img.shields.io/github/v/release/PrdnID/MSCharged-Android?label=Rilis&style=for-the-badge&color=orange&v=3)
 
-[![Unduh APK](https://img.shields.io/badge/UNDUH-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gaaprdn/MSCharged-Android/releases) [![Lapor Bug](https://img.shields.io/badge/LAPOR-BUG-d73a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gaaprdn/MSCharged-Android/issues)
+[![Unduh APK](https://img.shields.io/badge/UNDUH-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/PrdnID/MSCharged-Android/releases) [![Lapor Bug](https://img.shields.io/badge/LAPOR-BUG-d73a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrdnID/MSCharged-Android/issues)
 
 </div>
 
@@ -68,7 +68,7 @@ Proyek ini membawa **Mario Strikers Charged** versi Wii ke Android. Ini **bukan 
 
 Kirim hasil tes HP kamu lewat tombol di bawah. Hasil yang sudah ditinjau pengembang akan dimasukkan ke tabel.
 
-[![Kirim Tes Performa](https://img.shields.io/badge/Kirim%20Tes-Performa-2ea44f?style=for-the-badge)](https://github.com/Gaaprdn/MSCharged-Android/issues/new)
+[![Kirim Tes Performa](https://img.shields.io/badge/Kirim%20Tes-Performa-2ea44f?style=for-the-badge)](https://github.com/PrdnID/MSCharged-Android/issues/new)
 
 **Keterangan warna FPS:**
 
